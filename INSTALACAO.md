@@ -4,7 +4,7 @@ O Lume é um aplicativo para computador. Confira os arquivos e sistemas disponí
 
 ## Linux
 
-O pacote `.rpm` inicial é destinado ao **Fedora 44 x86_64**. Baixe o arquivo da versão e execute o comando na pasta onde ele foi salvo. Troque o nome pelo do arquivo baixado, caso seja diferente.
+O pacote `.rpm` inicial é destinado ao **Fedora 44 x86_64**. [Baixe o instalador](https://github.com/Tulio-bardini/lume-estudos/releases/download/v0.1.0/Lume-0.1.0-1.x86_64.rpm) e execute o comando na pasta onde ele foi salvo. Troque o nome pelo do arquivo baixado, caso seja diferente.
 
 ```sh
 sudo dnf install ./Lume-0.1.0-1.x86_64.rpm
