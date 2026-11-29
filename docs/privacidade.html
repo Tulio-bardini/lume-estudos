@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Como o Lume guarda seus estudos e usa dados ao conectar a Agenda do Google.">
+  <title>Política de privacidade | Lume</title>
+  <link rel="icon" href="./icone.png">
+  <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+  <header class="site-header frame"><a class="brand" href="./"><span aria-hidden="true">L.</span> Lume</a><nav aria-label="Navegação principal"><a href="./#agenda">Google Calendar</a><a href="./termos.html">Termos de uso</a></nav></header>
+  <main class="document frame">
+    <h1>Política de privacidade</h1>
+    <p>O Lume organiza materiais e revisões no computador do usuário. Esta política descreve os dados usados pelo aplicativo e pelas integrações opcionais.</p>
+
+    <h2>Dados guardados no computador</h2>
+    <p>Os materiais importados, textos extraídos, projetos, flashcards, histórico e datas de revisão ficam na pasta de dados do Lume no computador. As credenciais de integração ficam no cofre de credenciais do sistema operacional.</p>
+
+    <h2>Google Calendar</h2>
+    <p>A conexão começa quando você escolhe autorizar o Lume na página do Google. O Google emite tokens para a sua conta. O token de renovação fica no cofre do computador, e o Lume usa o token de acesso para se comunicar diretamente com o Google Calendar pela internet.</p>
+    <p>O Lume solicita a permissão para eventos nas agendas que você possui. A integração usa sua agenda principal para criar os lembretes de estudo, atualizar as datas e listas de perguntas e remover um lembrete do Lume quando seu grupo fica vazio. Os dados enviados para esses eventos são o título do tópico, a data, a quantidade de cartões, o tempo estimado e as perguntas. O Lume mantém as respostas e os anexos fora do evento.</p>
+    <p>Os dados recebidos das APIs do Google são usados para autorizar a conta e executar a sincronização solicitada. O Lume não vende esses dados nem os envia a provedores de IA. O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+    <h2>Desconectar e excluir dados</h2>
+    <p>Use <strong>Configurações → Google Calendar → Desconectar</strong> para solicitar a revogação. Com a confirmação do Google, o Lume apaga o token e as credenciais correspondentes do cofre local. Se houver falha na comunicação, a sincronização pausa e o aplicativo permite tentar novamente.</p>
+    <p>Você também pode revogar o acesso nas <a href="https://myaccount.google.com/connections">conexões da sua Conta do Google</a>. Os eventos já gravados podem ser removidos pela sua agenda. Para excluir o conteúdo de estudo do computador, feche o Lume e remova a pasta de dados do aplicativo. Faça uma cópia antes se quiser preservar o histórico e os materiais.</p>
+
+    <h2>Recursos opcionais de IA</h2>
+    <p>Quando você solicita uma operação de IA, o Lume envia ao provedor escolhido o conteúdo que a operação precisa, como a pergunta, a descrição do estudo, os materiais de referência selecionados ou as informações do cartão. O tratamento desse conteúdo pelo provedor segue a política dele.</p>
+
+    <h2>Site e contato</h2>
+    <p>Esta página é hospedada pelo GitHub Pages. A infraestrutura do GitHub trata metadados da visita conforme sua <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade</a>. O site do Lume não usa formulários de cadastro, anúncios ou scripts de análise de tráfego.</p>
+    <p>Para relatar um problema ou tirar dúvidas, use o <a href="https://github.com/Tulio-bardini/lume-estudos/issues">canal de suporte do projeto</a>. O canal é público. Preserve suas credenciais e dados pessoais ao registrar um relato.</p>
+  </main>
+  <footer class="site-footer frame"><a class="brand" href="./"><span aria-hidden="true">L.</span> Lume</a><nav aria-label="Informações do projeto"><a href="./termos.html">Termos de uso</a><a href="https://github.com/Tulio-bardini/lume-estudos/issues">Suporte</a></nav></footer>
+</body>
+</html>

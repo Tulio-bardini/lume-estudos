@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lume é um aplicativo de estudos para desktop com biblioteca local, flashcards e integração opcional com o Google Calendar.">
+  <meta name="theme-color" content="#181926">
+  <title>Lume | Biblioteca de estudos e revisões</title>
+  <link rel="canonical" href="https://tulio-bardini.github.io/lume-estudos/">
+  <link rel="icon" href="./icone.png">
+  <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header frame">
+    <a class="brand" href="./" aria-label="Lume, início"><span aria-hidden="true">L.</span> Lume</a>
+    <nav aria-label="Navegação principal">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#agenda">Google Calendar</a>
+      <a href="#instalar">Instalação</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="frame">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <p class="eyebrow">Aplicativo desktop de estudos</p>
+        <h1 id="titulo">Organize o estudo e saiba o que revisar<span>.</span></h1>
+        <p class="intro">Reúna PDFs e imagens, transforme o que estudou em flashcards e acompanhe suas revisões em uma biblioteca local.</p>
+        <div class="actions">
+          <a class="button primary" href="#instalar">Baixar o Lume</a>
+          <a class="button secondary" href="https://github.com/Tulio-bardini/lume-estudos/blob/main/INSTALACAO.md">Manual no GitHub</a>
+        </div>
+      </div>
+      <figure class="preview">
+        <div class="preview-bar"><span class="preview-mark" aria-hidden="true">L.</span> Lume <span class="preview-path">Projetos / Revisões</span></div>
+        <div class="preview-body">
+          <div class="preview-meta"><span>Teoria da computação</span><span>Flashcard</span></div>
+          <div class="preview-card">
+            <div class="preview-question">
+              <p class="eyebrow">Tente lembrar</p>
+              <h2>O que é um autômato finito?</h2>
+            </div>
+            <div class="preview-answer">
+              <strong>Resposta</strong>
+              <p>Um modelo de computação com um conjunto finito de estados e regras de transição.</p>
+              <div class="preview-note"><strong>Entenda o conceito</strong><p>A máquina lê a entrada passo a passo. O estado atual registra a informação necessária para decidir o próximo passo.</p></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Exemplo de um flashcard aberto no Lume.</figcaption>
+      </figure>
+    </section>
+
+    <section id="como-funciona" class="section" aria-labelledby="como-titulo">
+      <h2 id="como-titulo">Da leitura à revisão</h2>
+      <div class="feature-grid">
+        <article><h3>Monte sua biblioteca</h3><p>Guarde os materiais no computador e reúna várias referências em um tópico de estudo.</p></article>
+        <article><h3>Revise perguntas e respostas</h3><p>Crie cartões, registre como foi sua lembrança e deixe o FSRS calcular a próxima revisão.</p></article>
+        <article><h3>Leve seus cartões em PDF</h3><p>Exporte seus flashcards com respostas, explicações e conexões visíveis para consultar em qualquer leitor de PDF.</p></article>
+      </div>
+    </section>
+
+    <section id="agenda" class="section split" aria-labelledby="agenda-titulo">
+      <div>
+        <p class="eyebrow">Integração opcional</p>
+        <h2 id="agenda-titulo">As revisões na sua agenda</h2>
+        <p>Ao autorizar o Google Calendar, o Lume cria e atualiza lembretes na sua agenda principal. Cada evento reúne as perguntas de um tópico para aquele dia, com a quantidade de cartões e o tempo estimado.</p>
+        <p>O aplicativo se comunica diretamente com o Google. A autorização fica guardada no cofre de credenciais do computador. Você pode revogá-la em <strong>Configurações → Google Calendar → Desconectar</strong>.</p>
+        <a href="./privacidade.html">Como o Lume usa os dados da agenda</a>
+      </div>
+      <aside class="agenda-preview" aria-label="Exemplo de lembrete de revisão">
+        <p class="eyebrow">Evento de dia inteiro</p>
+        <h3>Teoria da computação</h3>
+        <dl><div><dt>Cartões para revisar</dt><dd>2</dd></div><div><dt>Tempo estimado</dt><dd>2 min</dd></div></dl>
+        <ol><li>O que é um autômato finito?</li><li>Como se reconhece uma linguagem regular?</li></ol>
+      </aside>
+    </section>
+
+    <section id="instalar" class="section install" aria-labelledby="instalar-titulo">
+      <div>
+        <h2 id="instalar-titulo">Instale no seu computador</h2>
+        <p>Os instaladores disponíveis ficam no GitHub Releases. O manual cobre Windows, Linux e macOS e indica o pacote certo para cada sistema.</p>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/Tulio-bardini/lume-estudos/releases">Ver instaladores</a>
+        <a class="button secondary" href="https://github.com/Tulio-bardini/lume-estudos/blob/main/INSTALACAO.md">Abrir manual de instalação</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer frame">
+    <a class="brand" href="./"><span aria-hidden="true">L.</span> Lume</a>
+    <nav aria-label="Informações do projeto">
+      <a href="./privacidade.html">Política de privacidade</a>
+      <a href="./termos.html">Termos de uso</a>
+      <a href="https://github.com/Tulio-bardini/lume-estudos/issues">Suporte</a>
+    </nav>
+  </footer>
+</body>
+</html>
