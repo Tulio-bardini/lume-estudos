@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "front": "O que é recuperação ativa?",
+      "back": "Tentar lembrar o conteúdo antes de consultar a resposta.",
+      "intervalDays": 2,
+      "details": {
+        "explanation": "Feche o material e explique o conceito com suas palavras.",
+        "relevance": "Ajuda a identificar o que você ainda precisa revisar.",
+        "connections": "Combine com revisão espaçada."
+      }
+    },
+    {
+      "front": "O que é revisão espaçada?",
+      "back": "Revisar um conteúdo em diferentes momentos ao longo do tempo."
+    }
+  ]
+}

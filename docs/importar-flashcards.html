@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aprenda a preparar um arquivo JSON e importar flashcards para um tópico de estudo no Lume.">
+  <meta name="theme-color" content="#181926">
+  <title>Como importar flashcards em JSON | Lume</title>
+  <link rel="canonical" href="https://tulio-bardini.github.io/lume-estudos/importar-flashcards.html">
+  <link rel="icon" href="./icone.png">
+  <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header frame">
+    <a class="brand" href="./" aria-label="Lume, início"><span aria-hidden="true">L.</span> Lume</a>
+    <nav aria-label="Navegação principal">
+      <a href="#como-importar">Como importar</a>
+      <a href="#formato">Formato JSON</a>
+      <a href="./#instalar">Instalação</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="document import-guide frame">
+    <h1>Importar flashcards no Lume</h1>
+    <p>Importe perguntas e respostas de um arquivo JSON para um tópico de estudo. Este guia vale para versões do Lume que já exibem o botão <strong>Importar flashcards</strong> no tópico.</p>
+    <div class="actions">
+      <a class="button primary" href="./modelo-flashcards.json" download>Baixar modelo JSON</a>
+    </div>
+
+    <section aria-labelledby="como-importar">
+      <h2 id="como-importar">Como importar</h2>
+      <ol>
+        <li>Edite o modelo e salve o arquivo com extensão <code>.json</code> e codificação UTF-8.</li>
+        <li>No Lume, abra o projeto e selecione um tópico em <strong>Conteúdos estudados</strong>.</li>
+        <li>Ao lado do título do tópico, clique em <strong>Importar flashcards</strong> e escolha o arquivo.</li>
+        <li>Confira os novos cartões em <strong>Flashcards do tópico</strong> e os prazos em <strong>Revisões</strong>.</li>
+      </ol>
+      <p>O Lume valida todo o arquivo antes de salvar. A importação adiciona novos cartões ao tópico. Importar o mesmo arquivo outra vez adiciona novas cópias.</p>
+      <p>Se o Google Calendar estiver conectado, os lembretes também entram na fila de sincronização.</p>
+    </section>
+
+    <section aria-labelledby="formato">
+      <h2 id="formato">Formato JSON, versão 1</h2>
+      <p>O arquivo deve conter um objeto com <code>version</code> igual a <code>1</code> e uma lista <code>cards</code>. Cada arquivo pode ter até 500 cartões e 5 MiB.</p>
+      <pre><code>{
+  "version": 1,
+  "cards": [
+    {
+      "front": "O que é recuperação ativa?",
+      "back": "Tentar lembrar o conteúdo antes de consultar a resposta.",
+      "intervalDays": 2,
+      "details": {
+        "explanation": "Feche o material e explique o conceito com suas palavras.",
+        "relevance": "Ajuda a identificar o que você ainda precisa revisar.",
+        "connections": "Combine com revisão espaçada."
+      }
+    },
+    {
+      "front": "O que é revisão espaçada?",
+      "back": "Revisar um conteúdo em diferentes momentos ao longo do tempo."
+    }
+  ]
+}</code></pre>
+      <ul>
+        <li><strong><code>front</code> e <code>back</code></strong> são textos obrigatórios e devem ter conteúdo. O limite é de 20.000 caracteres na frente e 50.000 no verso.</li>
+        <li><strong><code>intervalDays</code></strong> é opcional. Informe um número inteiro de 0 a 365 para definir em quantos dias será a primeira revisão. Se omitido, o cartão fica disponível para revisão no dia da importação.</li>
+        <li><strong><code>details</code></strong> é um objeto opcional. Seus campos <code>explanation</code> (explicação), <code>relevance</code> (por que importa) e <code>connections</code> (conexões) também são opcionais. Cada texto aceita até 4.000 caracteres.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer frame">
+    <a class="brand" href="./"><span aria-hidden="true">L.</span> Lume</a>
+    <nav aria-label="Informações do projeto">
+      <a href="./privacidade.html">Política de privacidade</a>
+      <a href="./termos.html">Termos de uso</a>
+      <a href="https://github.com/Tulio-bardini/lume-estudos/issues">Suporte</a>
+    </nav>
+  </footer>
+</body>
+</html>
