@@ -80,8 +80,19 @@ h1 span { color: var(--accent); }
 .agenda-preview dt { color: var(--muted); }
 .agenda-preview dd { margin: 0; font-weight: 700; }
 .agenda-preview ol { margin: 0; padding-left: 1.4rem; }
-.install { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .8rem 1.25rem; align-items: center; }
-.install .actions { margin-top: .45rem; }
+.install-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 1.35rem; }
+.install-platform, .install-source { padding: 1.25rem; border: 1px solid var(--line); border-radius: .8rem; background: var(--panel); }
+.install-platform h3 { font-size: 1.25rem; }
+.install-platform .install-availability { margin-top: .5rem; font-size: .9rem; font-weight: 700; }
+.install-platform .available { color: var(--teal); }
+.install-platform ol { padding-inline-start: 1.3rem; color: var(--muted); }
+.install-platform li + li { margin-top: .55rem; }
+.install code { color: var(--text); overflow-wrap: anywhere; }
+.install pre { margin: .6rem 0 0; padding: .65rem .75rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--crust); white-space: pre-wrap; }
+.install-source { margin-top: .8rem; }
+.install-source summary { cursor: pointer; font-weight: 700; }
+.install-source summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
+.install-source p { margin-top: .75rem; }
 
 .document { max-width: 49rem; padding-block: clamp(2rem, 6vw, 5rem); overflow-wrap: anywhere; }
 .document h1 { font-size: clamp(2rem, 5.4vw, 3.6rem); margin: 0 0 .9rem; }
@@ -95,6 +106,7 @@ h1 span { color: var(--accent); }
   .hero, .split { grid-template-columns: 1fr; }
   .hero { padding-block: 3rem; }
   .feature-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .install-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 36rem) {
   .site-header, .site-footer { align-items: flex-start; flex-direction: column; }

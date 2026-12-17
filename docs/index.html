@@ -78,14 +78,51 @@
     </section>
 
     <section id="instalar" class="section install" aria-labelledby="instalar-titulo">
-      <div>
-        <h2 id="instalar-titulo">Instale no seu computador</h2>
-        <p>O primeiro instalador está disponível para Fedora 44 em computadores x86_64. O manual reúne as instruções para Linux, Windows e macOS.</p>
+      <h2 id="instalar-titulo">Instale no seu computador</h2>
+      <p>Escolha o pacote para a versão do seu sistema e a arquitetura do processador. Consulte os arquivos disponíveis nas <a href="https://github.com/Tulio-bardini/lume-estudos/releases">versões publicadas no GitHub</a>.</p>
+
+      <div class="install-grid">
+        <article class="install-platform" aria-labelledby="instalar-linux">
+          <h3 id="instalar-linux">Linux</h3>
+          <p class="install-availability available">Disponível para Fedora 44 (x86_64)</p>
+          <ol>
+            <li><a href="https://github.com/Tulio-bardini/lume-estudos/releases/download/v0.1.0/Lume-0.1.0-1.x86_64.rpm">Baixe o pacote RPM</a> da versão de pré-lançamento 0.1.0.</li>
+            <li>Abra o terminal na pasta do download e execute
+              <pre><code>sudo dnf install ./Lume-0.1.0-1.x86_64.rpm</code></pre>
+            </li>
+            <li>Abra <strong>Lume</strong> no menu de aplicativos.</li>
+          </ol>
+          <p>Para Debian ou Ubuntu, quando houver um <code>.deb</code> compatível, instale-o com <code>sudo apt install ./nome-do-arquivo.deb</code>. Use o nome do arquivo baixado.</p>
+        </article>
+
+        <article class="install-platform" aria-labelledby="instalar-windows">
+          <h3 id="instalar-windows">Windows</h3>
+          <p class="install-availability">Instalador público pendente</p>
+          <ol>
+            <li>Quando for publicado, baixe o <code>.msi</code> ou <code>-setup.exe</code> para a arquitetura do seu computador.</li>
+            <li>Abra o arquivo e siga o assistente de instalação. Se o instalador pedir o WebView2 Runtime, <a href="https://developer.microsoft.com/microsoft-edge/webview2/">baixe-o no site da Microsoft</a>.</li>
+            <li>Abra <strong>Lume</strong> no menu <strong>Iniciar</strong>.</li>
+          </ol>
+        </article>
+
+        <article class="install-platform" aria-labelledby="instalar-macos">
+          <h3 id="instalar-macos">macOS</h3>
+          <p class="install-availability">Instalador público pendente</p>
+          <ol>
+            <li>Em <strong>Sobre Este Mac</strong>, confira o chip. Quando o pacote for publicado, escolha o <code>.dmg</code> para Apple Silicon (<code>arm64</code> ou <code>aarch64</code>) ou Intel (<code>x64</code>).</li>
+            <li>Abra o <code>.dmg</code> e arraste <strong>Lume</strong> para <strong>Aplicativos</strong>.</li>
+            <li>Abra <strong>Lume</strong> pela pasta <strong>Aplicativos</strong>.</li>
+          </ol>
+        </article>
       </div>
-      <div class="actions">
-        <a class="button primary" href="https://github.com/Tulio-bardini/lume-estudos/releases/download/v0.1.0/Lume-0.1.0-1.x86_64.rpm">Baixar para Fedora</a>
-        <a class="button secondary" href="https://github.com/Tulio-bardini/lume-estudos/blob/main/INSTALACAO.md">Abrir manual de instalação</a>
-      </div>
+
+      <details class="install-source">
+        <summary>Compilar a partir de uma cópia do código-fonte</summary>
+        <p>Instale Node.js, Rust e os <a href="https://v2.tauri.app/start/prerequisites/">pré-requisitos do Tauri</a> para seu sistema. Na raiz do código do Lume, execute</p>
+        <pre><code>npm ci
+npm run tauri -- build</code></pre>
+        <p>Os pacotes gerados ficam em <code>src-tauri/target/release/bundle/</code>.</p>
+      </details>
     </section>
   </main>
 
